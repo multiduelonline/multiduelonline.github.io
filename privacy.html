@@ -1,62 +1,204 @@
-Privacy Policy
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — MultiDuel Online</title>
+  <style>
+    :root {
+      --bg-color: #0b0f19;
+      --card-bg: #131a2a;
+      --text-main: #e2e8f0;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #1e293b;
+    }
 
-Effective Date: December 18, 2026
-Welcome to MultiDuel Online ("the App," "we," "us," or "our"). Your privacy is important to us. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application.
+    * {
+      box-sizing: border-box;
+    }
 
-1. Information We Collect
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      line-height: 1.65;
+    }
 
-When you use MultiDuel Online, we may collect the following types of information:
-• Account & Authentication Data: When you sign in using Google Sign-In or Sign in with Apple, we receive authentication tokens and basic profile information permitted by your settings, such as your user ID, display name, and email address (including Apple's private relay email, if selected).
-• Profile & Gameplay Data: We store your display name, profile avatar image you upload or select, match history, and leaderboard rankings.
-• Approximate Location (Country): When you connect to our game servers, our infrastructure provider (Cloudflare) determines your country based on your IP address. We store and use your country code solely to display your country flag next to your player profile and on leaderboards. We do not collect or store your precise GPS location or street address.
-• Ephemeral In-Game Chat: In-game chat messages are transmitted live between players during an active match only. We do not log, store, or retain chat messages on our servers—once a match ends, all chat messages are permanently discarded from memory.
-• Crash Logs & Diagnostics: If the App crashes or encounters an error, Firebase Crashlytics automatically collects diagnostic information, including crash stack traces, Crashlytics installation UUIDs, device state at the time of the crash, device model, and operating system version.
-• Device & Advertising Data: To display advertisements and maintain app performance, we and our third-party partners automatically collect device identifiers (such as Google Advertising ID / AAID or Apple IDFA), IP address, device model, operating system version, language settings, and ad interaction metrics.
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem 2.5rem;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+    }
 
-2. How We Use Your Information
+    h1 {
+      margin-top: 0;
+      font-size: 2rem;
+      color: #ffffff;
+    }
 
-We use the collected information to:
-• Create and manage your player account and sync progress across devices.
-• Pair you with opponents in two-player online matchmaking (Chess, Reversi, Gomoku, Matching 2, and Matching 3).
-• Display public leaderboards, player profiles, avatars, and country flags.
-• Relay live, real-time chat messages during active matches.
-• Diagnose crashes, fix bugs, and improve App stability and performance.
-• Serve and measure third-party advertisements to keep the App free to play.
-• Monitor server stability and prevent abuse or cheating.
+    .effective-date {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
 
-3. Third-Party Services and Advertising
+    h2 {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 1.35rem;
+      color: #ffffff;
+    }
 
-We integrate trusted third-party services that collect and process data under their own privacy policies:
-• Firebase Crashlytics (Crash Reporting): Provided by Google to collect crash logs and diagnostic metrics so we can identify and fix stability issues. Review the Firebase Privacy and Security documentation at https://firebase.google.com/support/privacy.
-• Cloudflare (Infrastructure & Country Detection): Used for server routing, security, and detecting country-level location from IP addresses to display player country flags. Review the Cloudflare Privacy Policy at https://www.cloudflare.com/privacypolicy/.
-• AppLovin (Advertising): Used to serve ads. AppLovin and its mediation partners may collect device identifiers, IP addresses, and usage data to show relevant or contextual ads and prevent ad fraud. Review the AppLovin Privacy Policy at https://legal.applovin.com/privacy/.
-• Google Sign-In & Google Play Services: Used for account authentication and core Android functionality. Review the Google Privacy Policy at https://policies.google.com/privacy.
-• Sign in with Apple: Used for account authentication on iOS devices. Review the Apple Privacy Policy at https://www.apple.com/legal/privacy/.
-Note: Depending on your region (such as the EEA, UK, or California), you may be prompted to consent to or opt out of personalized advertising upon launching the App, or you can reset/limit ad tracking in your device settings.
+    ul {
+      padding-left: 1.4rem;
+    }
 
-4. Public Visibility of Profile Data
+    li {
+      margin-bottom: 0.65rem;
+    }
 
-Please be aware that your display name, profile avatar, country flag, and leaderboard rankings are publicly visible to other players in matchmaking and on leaderboards. Messages sent in live in-game chat are immediately visible to your opponent during that match; while we do not store them, another player could take a screenshot during gameplay. Please do not share sensitive personal information in your username, avatar, or chat messages.
+    strong {
+      color: #f8fafc;
+    }
 
-5. Data Retention and Account Deletion
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
 
-We retain your account data, avatar, country flag, and match statistics for as long as your account remains active. Live chat messages are not retained after a match ends. Crashlytics retains crash stack traces and installation UUIDs for 90 days before automatic deletion.
-• How to Delete Your Account: You can request the permanent deletion of your account and associated personal data (including your authentication link, avatar, country flag, and profile records) at any time by using the in-app account deletion option or by emailing us at multiduelonline@gmail.com.
-• Upon receiving a valid request, we will delete your personal data within 30 days, except where retention is required by law or for security/anti-cheat records.
+    a:hover {
+      text-decoration: underline;
+    }
 
-6. Children's Privacy
+    .note {
+      background-color: rgba(56, 189, 248, 0.08);
+      border-left: 3px solid var(--accent);
+      padding: 0.85rem 1rem;
+      border-radius: 0 6px 6px 0;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
 
-MultiDuel Online is not intended for children under the age of 13 (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal data, please contact us so we can delete it promptly.
+    @media (max-width: 600px) {
+      .container {
+        padding: 1.5rem 1.25rem;
+      }
+      h1 {
+        font-size: 1.65rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Privacy Policy</h1>
+    <p class="effective-date"><strong>Effective Date:</strong> December 18, 2026</p>
 
-7. Security
+    <p>
+      Welcome to <strong>MultiDuel Online</strong> ("the App," "we," "us," or "our"). Your privacy is important to us. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application.
+    </p>
 
-We implement reasonable technical and organizational measures to protect your data from unauthorized access, alteration, or loss. However, no method of electronic transmission or storage is 100% secure.
+    <h2>1. Information We Collect</h2>
+    <p>When you use MultiDuel Online, we may collect the following types of information:</p>
+    <ul>
+      <li>
+        <strong>Account &amp; Authentication Data:</strong> When you sign in using <strong>Google Sign-In</strong> or <strong>Sign in with Apple</strong>, we receive authentication tokens and basic profile information permitted by your settings, such as your user ID, display name, and email address (including Apple's private relay email, if selected).
+      </li>
+      <li>
+        <strong>Profile &amp; Gameplay Data:</strong> We store your display name, profile avatar image you upload or select, match history, and leaderboard rankings.
+      </li>
+      <li>
+        <strong>Approximate Location (Country):</strong> When you connect to our game servers, our infrastructure provider (<strong>Cloudflare</strong>) determines your country based on your IP address. We store and use your country code solely to display your country flag next to your player profile and on leaderboards. We do not collect or store your precise GPS location or street address.
+      </li>
+      <li>
+        <strong>Ephemeral In-Game Chat:</strong> In-game chat messages are transmitted live between players during an active match only. <strong>We do not log, store, or retain chat messages on our servers</strong>—once a match ends, all chat messages are permanently discarded from memory.
+      </li>
+      <li>
+        <strong>Crash Logs &amp; Diagnostics:</strong> If the App crashes or encounters an error, <strong>Firebase Crashlytics</strong> automatically collects diagnostic information, including crash stack traces, Crashlytics installation UUIDs, device state at the time of the crash, device model, and operating system version.
+      </li>
+      <li>
+        <strong>Device &amp; Advertising Data:</strong> To display advertisements and maintain app performance, we and our third-party partners automatically collect device identifiers (such as Google Advertising ID / AAID or Apple IDFA), IP address, device model, operating system version, language settings, and ad interaction metrics.
+      </li>
+    </ul>
 
-8. Changes to This Privacy Policy
+    <h2>2. How We Use Your Information</h2>
+    <p>We use the collected information to:</p>
+    <ul>
+      <li>Create and manage your player account and sync progress across devices.</li>
+      <li>Pair you with opponents in two-player online matchmaking (Chess, Reversi, Gomoku, Matching 2, and Matching 3).</li>
+      <li>Display public leaderboards, player profiles, avatars, and country flags.</li>
+      <li>Relay live, real-time chat messages during active matches.</li>
+      <li>Diagnose crashes, fix bugs, and improve App stability and performance.</li>
+      <li>Serve and measure third-party advertisements to keep the App free to play.</li>
+      <li>Monitor server stability and prevent abuse or cheating.</li>
+    </ul>
 
-We may update this Privacy Policy periodically. Any changes will be reflected by updating the "Effective Date" at the top of this page. Continued use of the App after updates indicates your acceptance of the revised policy.
+    <h2>3. Third-Party Services and Advertising</h2>
+    <p>We integrate trusted third-party services that collect and process data under their own privacy policies:</p>
+    <ul>
+      <li>
+        <strong>Firebase Crashlytics (Crash Reporting):</strong> Provided by Google to collect crash logs and diagnostic metrics so we can identify and fix stability issues. Review the <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security documentation</a>.
+      </li>
+      <li>
+        <strong>Cloudflare (Infrastructure &amp; Country Detection):</strong> Used for server routing, security, and detecting country-level location from IP addresses to display player country flags. Review the <a href="https://www.cloudflare.com/privacypolicy" target="_blank" rel="noopener noreferrer">Cloudflare Privacy Policy</a>.
+      </li>
+      <li>
+        <strong>AppLovin (Advertising):</strong> Used to serve ads. AppLovin and its mediation partners may collect device identifiers, IP addresses, and usage data to show relevant or contextual ads and prevent ad fraud. Review the <a href="https://legal.applovin.com/privacy" target="_blank" rel="noopener noreferrer">AppLovin Privacy Policy</a>.
+      </li>
+      <li>
+        <strong>Google Sign-In &amp; Google Play Services:</strong> Used for account authentication and core Android functionality. Review the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+      </li>
+      <li>
+        <strong>Sign in with Apple:</strong> Used for account authentication on iOS devices. Review the <a href="https://www.apple.com/legal/privacy" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a>.
+      </li>
+    </ul>
+    <p class="note">
+      <strong>Note:</strong> Depending on your region (such as the EEA, UK, or California), you may be prompted to consent to or opt out of personalized advertising upon launching the App, or you can reset/limit ad tracking in your device settings.
+    </p>
 
-9. Contact Us
+    <h2>4. Public Visibility of Profile Data</h2>
+    <p>
+      Please be aware that your <strong>display name, profile avatar, country flag, and leaderboard rankings</strong> are publicly visible to other players in matchmaking and on leaderboards. Messages sent in <strong>live in-game chat</strong> are immediately visible to your opponent during that match; while we do not store them, another player could take a screenshot during gameplay. Please do not share sensitive personal information in your username, avatar, or chat messages.
+    </p>
 
-If you have questions about this Privacy Policy or wish to exercise your data privacy rights, please contact us at:
-multiduelonline@gmail.com
+    <h2>5. Data Retention and Account Deletion</h2>
+    <p>
+      We retain your account data, avatar, country flag, and match statistics for as long as your account remains active. Live chat messages are not retained after a match ends. Crashlytics retains crash stack traces and installation UUIDs for 90 days before automatic deletion.
+    </p>
+    <ul>
+      <li>
+        <strong>How to Delete Your Account:</strong> You can request the permanent deletion of your account and associated personal data (including your authentication link, avatar, country flag, and profile records) at any time by using the in-app account deletion option or by emailing us at <strong>multiduelonline@gmail.com</strong>.
+      </li>
+      <li>
+        Upon receiving a valid request, we will delete your personal data within <strong>30 days</strong>, except where retention is required by law or for security/anti-cheat records.
+      </li>
+    </ul>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      MultiDuel Online is not intended for children under the age of <strong>13</strong> (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal data, please contact us so we can delete it promptly.
+    </p>
+
+    <h2>7. Security</h2>
+    <p>
+      We implement reasonable technical and organizational measures to protect your data from unauthorized access, alteration, or loss. However, no method of electronic transmission or storage is 100% secure.
+    </p>
+
+    <h2>8. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy periodically. Any changes will be reflected by updating the "Effective Date" at the top of this page. Continued use of the App after updates indicates your acceptance of the revised policy.
+    </p>
+
+    <h2>9. Contact Us</h2>
+    <p>
+      If you have questions about this Privacy Policy or wish to exercise your data privacy rights, please contact us at:<br />
+      multiduelonline@gmail.com
+    </p>
